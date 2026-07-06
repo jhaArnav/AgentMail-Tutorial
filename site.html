@@ -334,7 +334,7 @@
       <li><a href="#references"><span class="n">9.</span> References</a></li>
       <li><a href="#appendix-prompt"><span class="n">A.</span> Appendix A: the full system prompt</a></li>
       <li><a href="#glossary"><span class="n">B.</span> Appendix B: glossary</a></li>
-      <li><a href="#deploy"><span class="n">C.</span> Appendix C: deploying it (AgentMail, Railway, Vercel)</a></li>
+      <li><a href="#deploy"><span class="n">C.</span> Appendix C: final production grade deployment</a></li>
     </ol>
   </nav>
 
@@ -875,7 +875,7 @@ if (doc.doc_type &amp;&amp; !doc.matched_item) doc.needs_human = true  <span cla
   </div>
 
   <!-- ============ APPENDIX C ============ -->
-  <h2 id="deploy" class="break">Appendix C: deploying it for real</h2>
+  <h2 id="deploy" class="break">Appendix C: final production grade deployment</h2>
   <p>Section 5 is the shape of the build. Here is the concrete version, distilled from the production deploy of the system this guide is based on. It rests on one split: the dashboard runs on <strong>Vercel</strong> (serverless), the always on agent worker runs on <strong>Railway</strong> (a single replica), and both share one Postgres database on <strong>Supabase</strong>.</p>
   <div class="appendix">
     <h3><span class="hn">C.1</span> AgentMail</h3>
